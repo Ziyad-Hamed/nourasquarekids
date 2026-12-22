@@ -1,0 +1,25 @@
+# Search/citation crawlers: allow (GEO visibility)
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+
+# Training crawlers: draft recommendation = disallow (protect characters/IP)
+# Separate decision; does not affect search citations.
+User-agent: GPTBot
+Disallow: /
+User-agent: ClaudeBot
+Disallow: /
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ziyad-hamed.github.io/nourasquarekids/sitemap.xml
